@@ -1,0 +1,33 @@
+{
+  "dataset_dir": "image",
+  "total_images": 517,
+  "indexed_images": 509,
+  "rejected_images": 8,
+  "indexed_by_label": {
+    "bo_sua": 23,
+    "cao": 44,
+    "cho_becgie": 12,
+    "cho_dom": 26,
+    "cuu": 87,
+    "huou": 58,
+    "lac_da": 31,
+    "lon": 15,
+    "meo_muop": 17,
+    "ngua_van": 18,
+    "soc": 60,
+    "su_tu": 17,
+    "tiger": 26,
+    "trau nuoc": 41,
+    "voi": 34
+  },
+  "rejected_by_label": {
+    "bo_sua": 2,
+    "cho_becgie": 2,
+    "cho_dom": 1,
+    "cuu": 2,
+    "huou": 1
+  },
+  "database_path": "artifacts/animals_cbir.sqlite",
+  "clean_dir": "artifacts/clean_images",
+  "mask_dir": "artifacts/masks"
+}

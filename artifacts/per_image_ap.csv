@@ -1,0 +1,510 @@
+﻿image_id,label,raw_path,clean_path,ap_full,ap@5
+1,bo_sua,image/bo_sua/cow (114).jpeg,artifacts/clean_images/0001_bo_sua.png,0.31797094002111986,0.95
+2,bo_sua,image/bo_sua/cow (117).jpeg,artifacts/clean_images/0002_bo_sua.png,0.09398847575534926,0.0
+3,bo_sua,image/bo_sua/cow (143).jpeg,artifacts/clean_images/0003_bo_sua.png,0.23022877328659652,0.4777777777777777
+4,bo_sua,image/bo_sua/cow (15).jpeg,artifacts/clean_images/0004_bo_sua.png,0.5294619714473062,1.0
+5,bo_sua,image/bo_sua/cow (151).jpeg,artifacts/clean_images/0005_bo_sua.png,0.570660757012018,1.0
+6,bo_sua,image/bo_sua/cow (1762).jpeg,artifacts/clean_images/0006_bo_sua.png,0.5218682635224341,1.0
+7,bo_sua,image/bo_sua/cow (1772).jpeg,artifacts/clean_images/0007_bo_sua.png,0.515788111692141,1.0
+8,bo_sua,image/bo_sua/cow (180).jpeg,artifacts/clean_images/0008_bo_sua.png,0.5629103993265931,1.0
+9,bo_sua,image/bo_sua/cow (1833).jpeg,artifacts/clean_images/0009_bo_sua.png,0.3631283651080113,0.95
+11,bo_sua,image/bo_sua/cow (1861).jpeg,artifacts/clean_images/0011_bo_sua.png,0.5748680801236222,1.0
+12,bo_sua,image/bo_sua/cow (206).jpeg,artifacts/clean_images/0012_bo_sua.png,0.2971138296454587,0.9166666666666666
+13,bo_sua,image/bo_sua/cow (321).jpeg,artifacts/clean_images/0013_bo_sua.png,0.34073968113534936,0.325
+14,bo_sua,image/bo_sua/cow (368).jpeg,artifacts/clean_images/0014_bo_sua.png,0.18596766136492135,0.5
+15,bo_sua,image/bo_sua/cow (405).jpeg,artifacts/clean_images/0015_bo_sua.png,0.11557685480764478,0.25
+17,bo_sua,image/bo_sua/cow (509).jpeg,artifacts/clean_images/0017_bo_sua.png,0.035851238601320994,0.0
+18,bo_sua,image/bo_sua/cow (578).jpeg,artifacts/clean_images/0018_bo_sua.png,0.5567547931621809,1.0
+19,bo_sua,image/bo_sua/cow (588).jpeg,artifacts/clean_images/0019_bo_sua.png,0.21721760836224357,1.0
+20,bo_sua,image/bo_sua/cow (593).jpeg,artifacts/clean_images/0020_bo_sua.png,0.5707062543092037,1.0
+21,bo_sua,image/bo_sua/cow (634).jpeg,artifacts/clean_images/0021_bo_sua.png,0.3693441912999825,0.7
+22,bo_sua,image/bo_sua/cow (652).jpeg,artifacts/clean_images/0022_bo_sua.png,0.3671762063067023,1.0
+23,bo_sua,image/bo_sua/cow (671).jpeg,artifacts/clean_images/0023_bo_sua.png,0.5451454883472008,1.0
+24,bo_sua,image/bo_sua/cow (768).jpeg,artifacts/clean_images/0024_bo_sua.png,0.3156875367471701,1.0
+25,bo_sua,image/bo_sua/cow (824).jpeg,artifacts/clean_images/0025_bo_sua.png,0.564788187832913,1.0
+26,cao,image/cao/cao_001.jpg,artifacts/clean_images/0026_cao.png,0.06927228504927448,0.0
+27,cao,image/cao/cao_002.jpg,artifacts/clean_images/0027_cao.png,0.21289355366187301,0.7555555555555555
+28,cao,image/cao/cao_007.jpg,artifacts/clean_images/0028_cao.png,0.362962471707837,0.9166666666666666
+29,cao,image/cao/cao_008.jpg,artifacts/clean_images/0029_cao.png,0.17117816026388458,0.0
+30,cao,image/cao/cao_012.jpg,artifacts/clean_images/0030_cao.png,0.23673947011396673,0.75
+31,cao,image/cao/cao_013.jpg,artifacts/clean_images/0031_cao.png,0.3191629928602294,1.0
+32,cao,image/cao/cao_015.jpg,artifacts/clean_images/0032_cao.png,0.14839812994432322,0.0
+33,cao,image/cao/cao_017.jpg,artifacts/clean_images/0033_cao.png,0.3205018427622723,0.95
+34,cao,image/cao/cao_018.jpg,artifacts/clean_images/0034_cao.png,0.30014653922707324,1.0
+35,cao,image/cao/cao_025.jpg,artifacts/clean_images/0035_cao.png,0.18525728304850808,1.0
+36,cao,image/cao/cao_029.jpg,artifacts/clean_images/0036_cao.png,0.12320433240455125,0.325
+37,cao,image/cao/cao_030.jpg,artifacts/clean_images/0037_cao.png,0.18653197636754043,0.75
+38,cao,image/cao/cao_031.jpg,artifacts/clean_images/0038_cao.png,0.3132383988062638,1.0
+39,cao,image/cao/cao_032.jpg,artifacts/clean_images/0039_cao.png,0.26364469828541903,0.8055555555555555
+40,cao,image/cao/cao_033.jpg,artifacts/clean_images/0040_cao.png,0.27280159693440215,1.0
+41,cao,image/cao/cao_034.jpg,artifacts/clean_images/0041_cao.png,0.4128301994224525,1.0
+42,cao,image/cao/cao_035.jpg,artifacts/clean_images/0042_cao.png,0.3219893122492016,1.0
+43,cao,image/cao/cao_036.jpg,artifacts/clean_images/0043_cao.png,0.2181647274508494,0.8333333333333333
+44,cao,image/cao/cao_038.jpg,artifacts/clean_images/0044_cao.png,0.37589508451722276,0.7000000000000001
+45,cao,image/cao/cao_039.jpg,artifacts/clean_images/0045_cao.png,0.24571961404881515,1.0
+46,cao,image/cao/cao_040.jpg,artifacts/clean_images/0046_cao.png,0.16405655539614908,1.0
+47,cao,image/cao/cao_041.jpg,artifacts/clean_images/0047_cao.png,0.350114386395535,1.0
+48,cao,image/cao/cao_042.jpg,artifacts/clean_images/0048_cao.png,0.23324395612977059,0.25
+49,cao,image/cao/cao_043.jpg,artifacts/clean_images/0049_cao.png,0.22898779120428892,0.2
+50,cao,image/cao/cao_044.jpg,artifacts/clean_images/0050_cao.png,0.3062808843113404,0.8875
+51,cao,image/cao/cao_045.jpg,artifacts/clean_images/0051_cao.png,0.12106315244387024,0.2
+52,cao,image/cao/cao_046.jpg,artifacts/clean_images/0052_cao.png,0.26755731996968724,0.9166666666666666
+53,cao,image/cao/cao_047.jpg,artifacts/clean_images/0053_cao.png,0.1425064637762623,0.0
+54,cao,image/cao/cao_048.jpg,artifacts/clean_images/0054_cao.png,0.1863525060823408,0.5
+55,cao,image/cao/cao_051.jpg,artifacts/clean_images/0055_cao.png,0.27957758666004934,0.7555555555555555
+56,cao,image/cao/cao_052.jpg,artifacts/clean_images/0056_cao.png,0.3136729017704259,0.6791666666666667
+57,cao,image/cao/cao_054.jpg,artifacts/clean_images/0057_cao.png,0.13486661292014485,0.0
+58,cao,image/cao/cao_055.jpg,artifacts/clean_images/0058_cao.png,0.3501818596426557,1.0
+59,cao,image/cao/cao_056.jpg,artifacts/clean_images/0059_cao.png,0.2867917160253931,0.7000000000000001
+60,cao,image/cao/cao_058.jpg,artifacts/clean_images/0060_cao.png,0.29883394339908625,1.0
+61,cao,image/cao/cao_059.jpg,artifacts/clean_images/0061_cao.png,0.26764561692322697,0.75
+62,cao,image/cao/cao_060.jpg,artifacts/clean_images/0062_cao.png,0.2548655168505178,0.5
+63,cao,image/cao/cao_062.jpg,artifacts/clean_images/0063_cao.png,0.2576978897664325,0.8055555555555555
+64,cao,image/cao/cao_063.jpg,artifacts/clean_images/0064_cao.png,0.2866317092943247,1.0
+65,cao,image/cao/cao_064.jpg,artifacts/clean_images/0065_cao.png,0.24664091366745414,0.5333333333333333
+66,cao,image/cao/cao_065.jpg,artifacts/clean_images/0066_cao.png,0.30524627423330153,0.8333333333333333
+67,cao,image/cao/cao_066.jpg,artifacts/clean_images/0067_cao.png,0.2829617798496581,1.0
+68,cao,image/cao/cao_067.jpg,artifacts/clean_images/0068_cao.png,0.2847316922629714,0.8055555555555555
+69,cao,image/cao/cao_069.jpg,artifacts/clean_images/0069_cao.png,0.2259467065600972,0.45
+70,cho_becgie,image/cho_becgie/085bad50-cho-becgie-duc-as-smart-object-1 (1).png,artifacts/clean_images/0070_cho_becgie.png,0.2498787424772189,1.0
+71,cho_becgie,image/cho_becgie/085bad50-cho-becgie-duc-as-smart-object-1.png,artifacts/clean_images/0071_cho_becgie.png,0.2622648640077804,1.0
+74,cho_becgie,image/cho_becgie/images.jpg,artifacts/clean_images/0074_cho_becgie.png,0.05828665506056565,0.0
+75,cho_becgie,image/cho_becgie/photo-2-15195745731381254068448.png,artifacts/clean_images/0075_cho_becgie.png,0.25171394575854095,1.0
+76,cho_becgie,image/cho_becgie/z7733441575147_5bc09a09a9f4d3ada5c6e3ed7b3351bd.jpg,artifacts/clean_images/0076_cho_becgie.png,0.29714650361904427,0.7000000000000001
+77,cho_becgie,image/cho_becgie/z7733441575150_3fe59dc1b28acdc6e110e4503c955c44.jpg,artifacts/clean_images/0077_cho_becgie.png,0.3476667305456836,0.8666666666666667
+78,cho_becgie,image/cho_becgie/z7733441575151_fb5ff2ca88a6eb797be64b89cf2e2f1c.jpg,artifacts/clean_images/0078_cho_becgie.png,0.2026712647447546,0.75
+79,cho_becgie,image/cho_becgie/z7733441575152_679d68cd0cc77189a4d9c940182af357.jpg,artifacts/clean_images/0079_cho_becgie.png,0.34839053234211176,0.8666666666666667
+80,cho_becgie,image/cho_becgie/z7733441584352_9f7268682586e37803039393872c8e30.jpg,artifacts/clean_images/0080_cho_becgie.png,0.5112236125177118,1.0
+81,cho_becgie,image/cho_becgie/z7733441584363_f370eaa3450085cae7780d6d0cffa422.jpg,artifacts/clean_images/0081_cho_becgie.png,0.3137776779238095,0.9166666666666666
+82,cho_becgie,image/cho_becgie/z7733441584370_8b7e47721a2e540f89c3b7a15f4ac889.jpg,artifacts/clean_images/0082_cho_becgie.png,0.0890093929488448,0.3333333333333333
+83,cho_becgie,image/cho_becgie/z7733441584377_dfa7a7f3b94da743ca49444ec89cb60a.jpg,artifacts/clean_images/0083_cho_becgie.png,0.2103892182095925,1.0
+84,cho_dom,image/cho_dom/images (1).jpg,artifacts/clean_images/0084_cho_dom.png,0.7238717101222246,1.0
+85,cho_dom,image/cho_dom/images (2).jpg,artifacts/clean_images/0085_cho_dom.png,0.38904306912956654,0.75
+86,cho_dom,image/cho_dom/images (3).jpg,artifacts/clean_images/0086_cho_dom.png,0.7584583351810583,1.0
+87,cho_dom,image/cho_dom/images (4).jpg,artifacts/clean_images/0087_cho_dom.png,0.8246996784097191,1.0
+88,cho_dom,image/cho_dom/images (5).jpg,artifacts/clean_images/0088_cho_dom.png,0.8479271052474714,1.0
+89,cho_dom,image/cho_dom/images (6).jpg,artifacts/clean_images/0089_cho_dom.png,0.7821825218817174,1.0
+90,cho_dom,image/cho_dom/images (7).jpg,artifacts/clean_images/0090_cho_dom.png,0.5168566650118942,0.75
+91,cho_dom,image/cho_dom/images (8).jpg,artifacts/clean_images/0091_cho_dom.png,0.7941714876042567,1.0
+92,cho_dom,image/cho_dom/images.jpg,artifacts/clean_images/0092_cho_dom.png,0.7374896485681133,1.0
+93,cho_dom,image/cho_dom/tải xuống (1).jpg,artifacts/clean_images/0093_cho_dom.png,0.7222438161192021,1.0
+94,cho_dom,image/cho_dom/tải xuống (2).jpg,artifacts/clean_images/0094_cho_dom.png,0.7154993688884546,1.0
+95,cho_dom,image/cho_dom/tải xuống (3).jpg,artifacts/clean_images/0095_cho_dom.png,0.6753475327833023,0.8875
+96,cho_dom,image/cho_dom/tải xuống (4).jpg,artifacts/clean_images/0096_cho_dom.png,0.6679521964015322,0.95
+97,cho_dom,image/cho_dom/tải xuống (5).jpg,artifacts/clean_images/0097_cho_dom.png,0.5848030864083547,1.0
+98,cho_dom,image/cho_dom/tải xuống (6).jpg,artifacts/clean_images/0098_cho_dom.png,0.2521426571109304,0.75
+99,cho_dom,image/cho_dom/tải xuống (7).jpg,artifacts/clean_images/0099_cho_dom.png,0.6064950075242388,1.0
+101,cho_dom,image/cho_dom/tải xuống (9).jpg,artifacts/clean_images/0101_cho_dom.png,0.6064950075242388,1.0
+102,cho_dom,image/cho_dom/tải xuống.jpg,artifacts/clean_images/0102_cho_dom.png,0.5134214931330172,0.8875
+103,cho_dom,image/cho_dom/z7750598246477_45b3416b0bb9f3dce23d4ad236d9c6f9.jpg,artifacts/clean_images/0103_cho_dom.png,0.6743618386999661,1.0
+104,cho_dom,image/cho_dom/z7750598283199_b91095219618404ef2fa281dc872f93f.jpg,artifacts/clean_images/0104_cho_dom.png,0.7842678999979401,1.0
+105,cho_dom,image/cho_dom/z7750598283200_a5605afd458e283aab0d2d04d1985ebe.jpg,artifacts/clean_images/0105_cho_dom.png,0.39232159253925813,0.8041666666666667
+106,cho_dom,image/cho_dom/z7750598283202_35d1507658abab5a949ba114da8c611a.jpg,artifacts/clean_images/0106_cho_dom.png,0.1855347306782404,0.8333333333333333
+107,cho_dom,image/cho_dom/z7750598304248_54be3cf9631522c96f1392864fc57c3e.jpg,artifacts/clean_images/0107_cho_dom.png,0.7561132366948581,1.0
+108,cho_dom,image/cho_dom/z7750598304249_fb4dffc276ce1cd651c019533f164310.jpg,artifacts/clean_images/0108_cho_dom.png,0.6892951892468718,1.0
+109,cho_dom,image/cho_dom/z7750598304250_d5ffafdaec0215e5931078bf785cd72f.jpg,artifacts/clean_images/0109_cho_dom.png,0.3524645717651122,0.75
+110,cho_dom,image/cho_dom/z7750598304251_99374ac89959f7a6b51d7f11a1e32b54.jpg,artifacts/clean_images/0110_cho_dom.png,0.0810865303249347,0.45
+111,cuu,image/cuu/cuu_002.jpg,artifacts/clean_images/0111_cuu.png,0.4132726292575712,0.6388888888888888
+112,cuu,image/cuu/cuu_005.jpg,artifacts/clean_images/0112_cuu.png,0.44278159140365075,1.0
+113,cuu,image/cuu/cuu_008.jpg,artifacts/clean_images/0113_cuu.png,0.49388284524189785,1.0
+114,cuu,image/cuu/cuu_009.jpg,artifacts/clean_images/0114_cuu.png,0.202257048472199,0.7
+115,cuu,image/cuu/cuu_015.jpg,artifacts/clean_images/0115_cuu.png,0.6878113484619652,1.0
+116,cuu,image/cuu/cuu_018.jpg,artifacts/clean_images/0116_cuu.png,0.7192867486916452,1.0
+117,cuu,image/cuu/cuu_020.jpg,artifacts/clean_images/0117_cuu.png,0.41871829657950715,0.95
+118,cuu,image/cuu/cuu_025.jpg,artifacts/clean_images/0118_cuu.png,0.6893677979185034,1.0
+119,cuu,image/cuu/cuu_027.jpg,artifacts/clean_images/0119_cuu.png,0.645799521897953,1.0
+120,cuu,image/cuu/cuu_028.jpg,artifacts/clean_images/0120_cuu.png,0.3378810848665223,0.9166666666666666
+121,cuu,image/cuu/cuu_030.jpg,artifacts/clean_images/0121_cuu.png,0.4724422251581275,0.7555555555555555
+122,cuu,image/cuu/cuu_033.jpg,artifacts/clean_images/0122_cuu.png,0.49870021060044056,0.7000000000000001
+123,cuu,image/cuu/cuu_035.jpg,artifacts/clean_images/0123_cuu.png,0.2904097730797738,0.0
+124,cuu,image/cuu/cuu_036.jpg,artifacts/clean_images/0124_cuu.png,0.5025154202313711,0.8875
+125,cuu,image/cuu/cuu_037.jpg,artifacts/clean_images/0125_cuu.png,0.6405439737286996,1.0
+126,cuu,image/cuu/cuu_038.jpg,artifacts/clean_images/0126_cuu.png,0.11993494034370134,0.0
+127,cuu,image/cuu/cuu_039.jpg,artifacts/clean_images/0127_cuu.png,0.5669727922312208,1.0
+128,cuu,image/cuu/cuu_040.jpg,artifacts/clean_images/0128_cuu.png,0.507798032610184,0.8875
+129,cuu,image/cuu/cuu_041.jpg,artifacts/clean_images/0129_cuu.png,0.7086264169428151,1.0
+130,cuu,image/cuu/cuu_042.jpg,artifacts/clean_images/0130_cuu.png,0.14619752457234148,0.2
+131,cuu,image/cuu/cuu_043.jpg,artifacts/clean_images/0131_cuu.png,0.438673648308774,0.8333333333333333
+132,cuu,image/cuu/cuu_044.jpg,artifacts/clean_images/0132_cuu.png,0.5511089368111877,1.0
+133,cuu,image/cuu/cuu_045.jpg,artifacts/clean_images/0133_cuu.png,0.3580651682469703,0.7
+134,cuu,image/cuu/cuu_046.jpg,artifacts/clean_images/0134_cuu.png,0.6286989610573831,1.0
+135,cuu,image/cuu/cuu_047.jpg,artifacts/clean_images/0135_cuu.png,0.6164057062943528,1.0
+136,cuu,image/cuu/cuu_048.jpg,artifacts/clean_images/0136_cuu.png,0.2113243025934703,0.25
+137,cuu,image/cuu/cuu_049.jpg,artifacts/clean_images/0137_cuu.png,0.21509429133652566,0.0
+138,cuu,image/cuu/cuu_050.jpg,artifacts/clean_images/0138_cuu.png,0.5378042705497542,1.0
+139,cuu,image/cuu/cuu_051.jpg,artifacts/clean_images/0139_cuu.png,0.5621893241131117,1.0
+140,cuu,image/cuu/cuu_052.jpg,artifacts/clean_images/0140_cuu.png,0.24081121607633624,0.3333333333333333
+141,cuu,image/cuu/cuu_053.jpg,artifacts/clean_images/0141_cuu.png,0.597965724253788,0.95
+142,cuu,image/cuu/cuu_054.jpg,artifacts/clean_images/0142_cuu.png,0.7317090281381098,1.0
+143,cuu,image/cuu/cuu_055.jpg,artifacts/clean_images/0143_cuu.png,0.2448068475829305,0.7000000000000001
+144,cuu,image/cuu/cuu_056.jpg,artifacts/clean_images/0144_cuu.png,0.7387497049210239,1.0
+145,cuu,image/cuu/cuu_057.jpg,artifacts/clean_images/0145_cuu.png,0.6813522918147161,1.0
+146,cuu,image/cuu/cuu_058.jpg,artifacts/clean_images/0146_cuu.png,0.669310866237932,1.0
+147,cuu,image/cuu/cuu_059.jpg,artifacts/clean_images/0147_cuu.png,0.6094642550181837,1.0
+148,cuu,image/cuu/cuu_060.jpg,artifacts/clean_images/0148_cuu.png,0.5311319930837969,0.7555555555555555
+149,cuu,image/cuu/cuu_061.jpg,artifacts/clean_images/0149_cuu.png,0.5642625948666752,1.0
+150,cuu,image/cuu/cuu_062.jpg,artifacts/clean_images/0150_cuu.png,0.5865279834285644,1.0
+151,cuu,image/cuu/cuu_063.jpg,artifacts/clean_images/0151_cuu.png,0.5500096824804455,1.0
+152,cuu,image/cuu/cuu_064.jpg,artifacts/clean_images/0152_cuu.png,0.45572065617762175,1.0
+153,cuu,image/cuu/cuu_065.jpg,artifacts/clean_images/0153_cuu.png,0.4495789148348422,1.0
+154,cuu,image/cuu/cuu_066.jpeg,artifacts/clean_images/0154_cuu.png,0.7211332221659831,1.0
+155,cuu,image/cuu/cuu_067.jpeg,artifacts/clean_images/0155_cuu.png,0.757712200997963,1.0
+156,cuu,image/cuu/cuu_068.jpeg,artifacts/clean_images/0156_cuu.png,0.4377295353826304,1.0
+157,cuu,image/cuu/cuu_069.jpeg,artifacts/clean_images/0157_cuu.png,0.1939305982745284,0.5
+158,cuu,image/cuu/cuu_070.jpeg,artifacts/clean_images/0158_cuu.png,0.25267587487511933,0.75
+159,cuu,image/cuu/cuu_071.jpeg,artifacts/clean_images/0159_cuu.png,0.7294585088488268,1.0
+160,cuu,image/cuu/cuu_072.jpeg,artifacts/clean_images/0160_cuu.png,0.4318172940946062,0.75
+162,cuu,image/cuu/cuu_074.jpeg,artifacts/clean_images/0162_cuu.png,0.5898788107286917,1.0
+163,cuu,image/cuu/cuu_075.jpeg,artifacts/clean_images/0163_cuu.png,0.45269771860591207,1.0
+165,cuu,image/cuu/cuu_077.jpeg,artifacts/clean_images/0165_cuu.png,0.41134844710060864,0.8333333333333333
+166,cuu,image/cuu/cuu_078.jpeg,artifacts/clean_images/0166_cuu.png,0.5019949663956288,1.0
+167,cuu,image/cuu/cuu_079.jpeg,artifacts/clean_images/0167_cuu.png,0.36045034911327284,1.0
+168,cuu,image/cuu/cuu_080.jpeg,artifacts/clean_images/0168_cuu.png,0.4081900012519698,0.325
+169,cuu,image/cuu/cuu_081.jpeg,artifacts/clean_images/0169_cuu.png,0.19908829549103038,0.45
+170,cuu,image/cuu/cuu_082.jpeg,artifacts/clean_images/0170_cuu.png,0.5467498869215873,1.0
+171,cuu,image/cuu/cuu_083.jpeg,artifacts/clean_images/0171_cuu.png,0.5629719443920272,1.0
+172,cuu,image/cuu/cuu_084.jpeg,artifacts/clean_images/0172_cuu.png,0.43122480079715175,1.0
+173,cuu,image/cuu/cuu_085.jpeg,artifacts/clean_images/0173_cuu.png,0.5847227167758348,0.8875
+174,cuu,image/cuu/cuu_086.jpeg,artifacts/clean_images/0174_cuu.png,0.7159747229526076,1.0
+175,cuu,image/cuu/cuu_087.jpeg,artifacts/clean_images/0175_cuu.png,0.3375468678849123,1.0
+176,cuu,image/cuu/cuu_089.jpeg,artifacts/clean_images/0176_cuu.png,0.5286743811271776,1.0
+177,cuu,image/cuu/cuu_090.jpeg,artifacts/clean_images/0177_cuu.png,0.4964873225138995,0.95
+178,cuu,image/cuu/cuu_091.jpeg,artifacts/clean_images/0178_cuu.png,0.47889737077163014,0.95
+179,cuu,image/cuu/cuu_092.jpeg,artifacts/clean_images/0179_cuu.png,0.625950070006991,1.0
+180,cuu,image/cuu/cuu_093.jpeg,artifacts/clean_images/0180_cuu.png,0.34042718972464403,1.0
+181,cuu,image/cuu/cuu_094.jpeg,artifacts/clean_images/0181_cuu.png,0.721177708865821,1.0
+182,cuu,image/cuu/cuu_095.jpeg,artifacts/clean_images/0182_cuu.png,0.5110218190199581,1.0
+183,cuu,image/cuu/cuu_096.jpeg,artifacts/clean_images/0183_cuu.png,0.5353132344315311,0.95
+184,cuu,image/cuu/cuu_097.jpeg,artifacts/clean_images/0184_cuu.png,0.7524975804938461,1.0
+185,cuu,image/cuu/cuu_098.jpeg,artifacts/clean_images/0185_cuu.png,0.4289587335813272,0.8333333333333333
+186,cuu,image/cuu/cuu_099.jpeg,artifacts/clean_images/0186_cuu.png,0.522205905362145,1.0
+187,cuu,image/cuu/cuu_100.jpeg,artifacts/clean_images/0187_cuu.png,0.3757648167067273,0.6791666666666667
+188,cuu,image/cuu/cuu_101.jpeg,artifacts/clean_images/0188_cuu.png,0.7449974653807214,1.0
+189,cuu,image/cuu/cuu_102.jpeg,artifacts/clean_images/0189_cuu.png,0.4678174293185334,0.8875
+190,cuu,image/cuu/cuu_103.jpeg,artifacts/clean_images/0190_cuu.png,0.6042347669845761,1.0
+191,cuu,image/cuu/cuu_104.jpeg,artifacts/clean_images/0191_cuu.png,0.6453742400819727,1.0
+192,cuu,image/cuu/cuu_105.jpeg,artifacts/clean_images/0192_cuu.png,0.4232043802789623,1.0
+193,cuu,image/cuu/cuu_106.jpeg,artifacts/clean_images/0193_cuu.png,0.5201253167345985,0.8055555555555555
+194,cuu,image/cuu/cuu_107.jpeg,artifacts/clean_images/0194_cuu.png,0.4276678297415616,1.0
+195,cuu,image/cuu/cuu_108.jpeg,artifacts/clean_images/0195_cuu.png,0.5563829808428556,1.0
+196,cuu,image/cuu/cuu_109.jpeg,artifacts/clean_images/0196_cuu.png,0.6706202215163994,1.0
+197,cuu,image/cuu/cuu_112.jpeg,artifacts/clean_images/0197_cuu.png,0.6908549222074631,1.0
+198,cuu,image/cuu/cuu_113.jpeg,artifacts/clean_images/0198_cuu.png,0.5472714383784613,0.6791666666666667
+199,cuu,image/cuu/cuu_115.jpeg,artifacts/clean_images/0199_cuu.png,0.5113702163408477,1.0
+200,huou,image/huou/huou_001.jpg,artifacts/clean_images/0200_huou.png,0.4050810230667615,1.0
+201,huou,image/huou/huou_003.jpg,artifacts/clean_images/0201_huou.png,0.1797810191138365,1.0
+202,huou,image/huou/huou_004.jpg,artifacts/clean_images/0202_huou.png,0.3217752411168289,0.95
+203,huou,image/huou/huou_007.jpg,artifacts/clean_images/0203_huou.png,0.3174203627886778,1.0
+204,huou,image/huou/huou_009.jpg,artifacts/clean_images/0204_huou.png,0.20727208505535547,0.8875
+205,huou,image/huou/huou_010.jpg,artifacts/clean_images/0205_huou.png,0.13838609077105404,0.5
+206,huou,image/huou/huou_011.jpg,artifacts/clean_images/0206_huou.png,0.12301285721619352,1.0
+208,huou,image/huou/huou_014.jpg,artifacts/clean_images/0208_huou.png,0.24587885966451825,1.0
+209,huou,image/huou/huou_017.jpg,artifacts/clean_images/0209_huou.png,0.13641764051866875,1.0
+210,huou,image/huou/huou_018.jpg,artifacts/clean_images/0210_huou.png,0.17068000002073327,0.3666666666666667
+211,huou,image/huou/huou_019.jpg,artifacts/clean_images/0211_huou.png,0.25552943085046115,0.6791666666666667
+212,huou,image/huou/huou_020.jpg,artifacts/clean_images/0212_huou.png,0.26819967727654226,1.0
+213,huou,image/huou/huou_021.jpg,artifacts/clean_images/0213_huou.png,0.08621341410064337,0.25
+214,huou,image/huou/huou_022.jpg,artifacts/clean_images/0214_huou.png,0.24497273994333044,1.0
+215,huou,image/huou/huou_023.jpg,artifacts/clean_images/0215_huou.png,0.1455319798498455,0.5
+216,huou,image/huou/huou_024.jpg,artifacts/clean_images/0216_huou.png,0.4212869355574406,1.0
+217,huou,image/huou/huou_025.jpg,artifacts/clean_images/0217_huou.png,0.23846158861988573,0.8055555555555555
+218,huou,image/huou/huou_026.jpg,artifacts/clean_images/0218_huou.png,0.41975967763155725,1.0
+219,huou,image/huou/huou_027.jpg,artifacts/clean_images/0219_huou.png,0.22571472791675956,0.9166666666666666
+220,huou,image/huou/huou_028.jpg,artifacts/clean_images/0220_huou.png,0.2933130962281868,0.75
+221,huou,image/huou/huou_029.jpg,artifacts/clean_images/0221_huou.png,0.2521522745505628,1.0
+222,huou,image/huou/huou_030.jpg,artifacts/clean_images/0222_huou.png,0.10094148724815415,0.2
+223,huou,image/huou/huou_031.jpg,artifacts/clean_images/0223_huou.png,0.17164974945905973,1.0
+224,huou,image/huou/huou_032.jpg,artifacts/clean_images/0224_huou.png,0.38939156014578863,1.0
+225,huou,image/huou/huou_033.jpg,artifacts/clean_images/0225_huou.png,0.28464791703830483,1.0
+226,huou,image/huou/huou_034.jpg,artifacts/clean_images/0226_huou.png,0.10611534703570868,0.0
+227,huou,image/huou/huou_036.jpg,artifacts/clean_images/0227_huou.png,0.2639075731864585,1.0
+228,huou,image/huou/huou_037.jpg,artifacts/clean_images/0228_huou.png,0.4152434696845629,1.0
+229,huou,image/huou/huou_040.jpg,artifacts/clean_images/0229_huou.png,0.3201565403150036,0.95
+230,huou,image/huou/huou_042.jpg,artifacts/clean_images/0230_huou.png,0.11807586584496188,0.25
+231,huou,image/huou/huou_044.jpg,artifacts/clean_images/0231_huou.png,0.29421148985409856,0.9166666666666666
+232,huou,image/huou/huou_046.jpg,artifacts/clean_images/0232_huou.png,0.17476997137297487,0.5
+233,huou,image/huou/huou_049.jpg,artifacts/clean_images/0233_huou.png,0.27936180458012605,0.8055555555555555
+234,huou,image/huou/huou_050.jpg,artifacts/clean_images/0234_huou.png,0.23281398925799038,1.0
+235,huou,image/huou/huou_051.jpg,artifacts/clean_images/0235_huou.png,0.08107912209174614,0.0
+236,huou,image/huou/huou_052.jpg,artifacts/clean_images/0236_huou.png,0.42350488275614795,1.0
+237,huou,image/huou/huou_053.jpg,artifacts/clean_images/0237_huou.png,0.24206581662423043,0.8041666666666667
+238,huou,image/huou/huou_054.jpg,artifacts/clean_images/0238_huou.png,0.40905526793392655,1.0
+239,huou,image/huou/huou_055.jpg,artifacts/clean_images/0239_huou.png,0.3946863240808084,0.9166666666666666
+240,huou,image/huou/huou_056.jpg,artifacts/clean_images/0240_huou.png,0.17368682993952722,1.0
+241,huou,image/huou/huou_057.jpg,artifacts/clean_images/0241_huou.png,0.1687877510013942,0.8666666666666667
+242,huou,image/huou/huou_058.jpg,artifacts/clean_images/0242_huou.png,0.11585330732696959,0.5
+243,huou,image/huou/huou_059.jpg,artifacts/clean_images/0243_huou.png,0.31786045197270535,0.8666666666666667
+244,huou,image/huou/huou_060.jpg,artifacts/clean_images/0244_huou.png,0.25280683025651796,1.0
+245,huou,image/huou/huou_061.jpg,artifacts/clean_images/0245_huou.png,0.40913434711788577,1.0
+246,huou,image/huou/huou_062.jpg,artifacts/clean_images/0246_huou.png,0.3509727736299409,0.8055555555555555
+247,huou,image/huou/huou_063.jpg,artifacts/clean_images/0247_huou.png,0.21286509764872313,0.5
+248,huou,image/huou/huou_066.jpg,artifacts/clean_images/0248_huou.png,0.23090559966397836,0.9166666666666666
+249,huou,image/huou/huou_067.jpg,artifacts/clean_images/0249_huou.png,0.3021445481539412,0.8055555555555555
+250,huou,image/huou/huou_068.jpg,artifacts/clean_images/0250_huou.png,0.29216181257668256,1.0
+251,huou,image/huou/huou_069.jpg,artifacts/clean_images/0251_huou.png,0.18557656991465524,0.8333333333333333
+252,huou,image/huou/huou_071.jpg,artifacts/clean_images/0252_huou.png,0.20429547159623515,0.5833333333333333
+253,huou,image/huou/huou_072.jpg,artifacts/clean_images/0253_huou.png,0.15793025030672247,0.8055555555555555
+254,huou,image/huou/huou_073.jpg,artifacts/clean_images/0254_huou.png,0.28364729773080927,0.9166666666666666
+255,huou,image/huou/huou_075.jpg,artifacts/clean_images/0255_huou.png,0.31211242277017165,0.9166666666666666
+256,huou,image/huou/huou_076.jpg,artifacts/clean_images/0256_huou.png,0.31349198939518397,1.0
+257,huou,image/huou/huou_077.jpg,artifacts/clean_images/0257_huou.png,0.09305926904090711,0.0
+258,huou,image/huou/huou_078.jpg,artifacts/clean_images/0258_huou.png,0.24466254008848992,1.0
+259,lac_da,image/lac_da/-16752562936831395269340.webp,artifacts/clean_images/0259_lac_da.png,0.37543580275425636,0.8041666666666667
+260,lac_da,image/lac_da/buou-chinh-la-kho-luu-tru-nang-luong-cua-lac-da-916264.jpg,artifacts/clean_images/0260_lac_da.png,0.3634153458893978,1.0
+261,lac_da,image/lac_da/istockphoto-1135387732-612x612.jpg,artifacts/clean_images/0261_lac_da.png,0.4398189886587369,0.9166666666666666
+262,lac_da,image/lac_da/istockphoto-1135388092-612x612.jpg,artifacts/clean_images/0262_lac_da.png,0.4625915409836845,1.0
+263,lac_da,image/lac_da/istockphoto-1149940380-612x612.jpg,artifacts/clean_images/0263_lac_da.png,0.37589034690996254,1.0
+264,lac_da,image/lac_da/istockphoto-1154879233-612x612.jpg,artifacts/clean_images/0264_lac_da.png,0.4411652803588557,1.0
+265,lac_da,image/lac_da/istockphoto-1174299659-612x612.jpg,artifacts/clean_images/0265_lac_da.png,0.48573027804851876,1.0
+266,lac_da,image/lac_da/istockphoto-1310966659-612x612.jpg,artifacts/clean_images/0266_lac_da.png,0.2803337221997525,1.0
+267,lac_da,image/lac_da/istockphoto-1316311017-612x612.jpg,artifacts/clean_images/0267_lac_da.png,0.1150756604715258,1.0
+268,lac_da,image/lac_da/istockphoto-1361442055-612x612.jpg,artifacts/clean_images/0268_lac_da.png,0.37157909467297917,1.0
+269,lac_da,image/lac_da/istockphoto-146823885-612x612.jpg,artifacts/clean_images/0269_lac_da.png,0.36308172073098555,1.0
+270,lac_da,image/lac_da/istockphoto-151529246-612x612.jpg,artifacts/clean_images/0270_lac_da.png,0.4665503234476374,1.0
+271,lac_da,image/lac_da/istockphoto-166357669-612x612.jpg,artifacts/clean_images/0271_lac_da.png,0.38897465579722884,0.6388888888888888
+272,lac_da,image/lac_da/istockphoto-174860134-612x612.jpg,artifacts/clean_images/0272_lac_da.png,0.4589587372727906,0.95
+273,lac_da,image/lac_da/istockphoto-1862520308-640x640.png,artifacts/clean_images/0273_lac_da.png,0.47984305064961663,0.8041666666666667
+274,lac_da,image/lac_da/istockphoto-2128677289-612x612.jpg,artifacts/clean_images/0274_lac_da.png,0.2184691581954411,0.3666666666666667
+275,lac_da,image/lac_da/istockphoto-2196991059-612x612.jpg,artifacts/clean_images/0275_lac_da.png,0.3364951341789536,0.4777777777777777
+276,lac_da,image/lac_da/istockphoto-2202380621-612x612.jpg,artifacts/clean_images/0276_lac_da.png,0.1713784856832751,0.0
+277,lac_da,image/lac_da/istockphoto-2212199410-612x612.jpg,artifacts/clean_images/0277_lac_da.png,0.5997972893380381,1.0
+278,lac_da,image/lac_da/istockphoto-2246005964-612x612.jpg,artifacts/clean_images/0278_lac_da.png,0.27325225815325,1.0
+279,lac_da,image/lac_da/istockphoto-2248070844-612x612.jpg,artifacts/clean_images/0279_lac_da.png,0.5708805207883818,1.0
+280,lac_da,image/lac_da/istockphoto-467428334-612x612.jpg,artifacts/clean_images/0280_lac_da.png,0.47166715379231505,1.0
+281,lac_da,image/lac_da/istockphoto-481523413-612x612.jpg,artifacts/clean_images/0281_lac_da.png,0.4976563393292776,1.0
+282,lac_da,image/lac_da/istockphoto-498464351-612x612.jpg,artifacts/clean_images/0282_lac_da.png,0.4868282075344361,1.0
+283,lac_da,image/lac_da/istockphoto-502158182-612x612.jpg,artifacts/clean_images/0283_lac_da.png,0.2601421277191382,0.8333333333333333
+284,lac_da,image/lac_da/istockphoto-504431098-612x612.jpg,artifacts/clean_images/0284_lac_da.png,0.2784977535764514,1.0
+285,lac_da,image/lac_da/istockphoto-672465338-612x612.jpg,artifacts/clean_images/0285_lac_da.png,0.4661755235960402,1.0
+286,lac_da,image/lac_da/istockphoto-93212309-612x612.jpg,artifacts/clean_images/0286_lac_da.png,0.43506366798706875,1.0
+287,lac_da,image/lac_da/lac-da-1.jpg,artifacts/clean_images/0287_lac_da.png,0.07712119623296912,0.5
+288,lac_da,image/lac_da/lac-da-chua-mo-o-dau-1.jpg,artifacts/clean_images/0288_lac_da.png,0.27864335049152267,1.0
+289,lac_da,image/lac_da/lacda_virm.webp,artifacts/clean_images/0289_lac_da.png,0.49260187763520136,0.8041666666666667
+290,lon,image/lon/0f86ae9592.jpg,artifacts/clean_images/0290_lon.png,0.6576764574668357,0.8875
+291,lon,image/lon/3b7eb74038.jpg,artifacts/clean_images/0291_lon.png,0.05068303165102306,0.0
+292,lon,image/lon/con-lon-crop-1539366856272166690165.webp,artifacts/clean_images/0292_lon.png,0.4797812128601988,0.7000000000000001
+293,lon,image/lon/Duc-Yorkshire-BT66.jpg,artifacts/clean_images/0293_lon.png,0.4540253191126866,1.0
+294,lon,image/lon/ngoai-hinh.jpg,artifacts/clean_images/0294_lon.png,0.628357950892023,1.0
+295,lon,image/lon/unnamed.png,artifacts/clean_images/0295_lon.png,0.42134069385500206,1.0
+296,lon,image/lon/z7750975815401_74a7eb75735e0e963d230ed4434cf1a8.jpg,artifacts/clean_images/0296_lon.png,0.5672089132056511,1.0
+297,lon,image/lon/z7750975815535_414b13da031e17b5a29c13e79e07e153.jpg,artifacts/clean_images/0297_lon.png,0.3228613152255799,1.0
+298,lon,image/lon/z7750975832009_e6812c4e8ebe5ffdf35ea8dd24040dd3.jpg,artifacts/clean_images/0298_lon.png,0.5770648577023225,1.0
+299,lon,image/lon/z7750975832011_950ecda1355dd6085815fcba070a7218.jpg,artifacts/clean_images/0299_lon.png,0.6588985363430303,1.0
+300,lon,image/lon/z7750975850474_00c9699ee95e78c0aa7f07648ec0256e.jpg,artifacts/clean_images/0300_lon.png,0.48871208707374,1.0
+301,lon,image/lon/z7750975850733_bb918d5ca1f7eef7551aff375dfd626d.jpg,artifacts/clean_images/0301_lon.png,0.5988807484312478,1.0
+302,lon,image/lon/z7750975881271_52ffb424e9c24d2ceb0b1059b1abe070.jpg,artifacts/clean_images/0302_lon.png,0.6037663356312712,1.0
+303,lon,image/lon/z7750975896282_4b1f65b286c305ef77c3c65f2f3d4f6c.jpg,artifacts/clean_images/0303_lon.png,0.4725163586407719,1.0
+304,lon,image/lon/z7750975912704_9a1c2e84f4150c3a439720e99a50200a.jpg,artifacts/clean_images/0304_lon.png,0.4514735073723149,1.0
+305,meo_muop,image/meo_muop/3542.avif,artifacts/clean_images/0305_meo_muop.png,0.0807110137335539,0.0
+306,meo_muop,image/meo_muop/istockphoto-478775953-1024x1024.jpg,artifacts/clean_images/0306_meo_muop.png,0.141592621399101,1.0
+307,meo_muop,image/meo_muop/meo-muop-long-ngan-mau-cam-dang-ngoi_772720-3783.avif,artifacts/clean_images/0307_meo_muop.png,0.3142278255049361,0.7
+308,meo_muop,image/meo_muop/orange-white-tabby-cat-sitting-260nw-2665092425.webp,artifacts/clean_images/0308_meo_muop.png,0.1605191760647412,0.2
+309,meo_muop,image/meo_muop/z7729461778531_2500522e0cd6b7a693f8ad5d3258f78c.jpg,artifacts/clean_images/0309_meo_muop.png,0.08134396912916461,0.0
+310,meo_muop,image/meo_muop/z7729461836651_f659dd5d12be5575c7a8576bdc24ec85.jpg,artifacts/clean_images/0310_meo_muop.png,0.13538111800288635,0.7
+311,meo_muop,image/meo_muop/z7729461836696_a7730253ebbf2e998312a50896bc3ca1.jpg,artifacts/clean_images/0311_meo_muop.png,0.25975144946865786,0.7555555555555555
+312,meo_muop,image/meo_muop/z7729461836697_7d564c08e34463e8fd5c9fc28a4b1aeb.jpg,artifacts/clean_images/0312_meo_muop.png,0.3407047676922198,0.9166666666666666
+313,meo_muop,image/meo_muop/z7729461836747_e0150e8163d265a1cc8901165c68b7fe.jpg,artifacts/clean_images/0313_meo_muop.png,0.2802962680798644,0.8333333333333333
+314,meo_muop,image/meo_muop/z7729461836800_109e51f6a9daa165fa25b6b03ec2c4d3.jpg,artifacts/clean_images/0314_meo_muop.png,0.14364749971113994,0.75
+315,meo_muop,image/meo_muop/z7729461836866_aab2c10a2bd9b8bdf7048692d78a03a8.jpg,artifacts/clean_images/0315_meo_muop.png,0.17497408687206278,1.0
+316,meo_muop,image/meo_muop/z7729461895190_f5502cecab58ae1c7d2345559fe48597.jpg,artifacts/clean_images/0316_meo_muop.png,0.25494620607304597,1.0
+317,meo_muop,image/meo_muop/z7729461895263_6ef7b21a9828b326800c7773de08e8a4.jpg,artifacts/clean_images/0317_meo_muop.png,0.25325344382296927,1.0
+318,meo_muop,image/meo_muop/z7729461895325_34c7fa7267e6ed58219ff32cd30df40a.jpg,artifacts/clean_images/0318_meo_muop.png,0.38438373193870956,1.0
+319,meo_muop,image/meo_muop/z7729461895326_5674671ccbbc7ad66b55b380c13e5392.jpg,artifacts/clean_images/0319_meo_muop.png,0.31459436788136197,0.9166666666666666
+320,meo_muop,image/meo_muop/z7729461895404_951d2ac82c7bb47b30a9806b9387a3e9.jpg,artifacts/clean_images/0320_meo_muop.png,0.05722767395917505,0.0
+321,meo_muop,image/meo_muop/z7729461954583_3b6e837a4a7fe21b3517ce50a26ec732.jpg,artifacts/clean_images/0321_meo_muop.png,0.1626361831300224,1.0
+322,ngua_van,image/ngua_van/08e88cb0eb.jpg,artifacts/clean_images/0322_ngua_van.png,0.30196094708038196,1.0
+323,ngua_van,image/ngua_van/170fd0528c.jpg,artifacts/clean_images/0323_ngua_van.png,0.10857762455881666,0.5833333333333333
+324,ngua_van,image/ngua_van/20150115160120-1371124.jpg,artifacts/clean_images/0324_ngua_van.png,0.29370139485951646,0.6388888888888888
+325,ngua_van,image/ngua_van/2ca8813e35.jpg,artifacts/clean_images/0325_ngua_van.png,0.217514719547682,0.8333333333333333
+326,ngua_van,image/ngua_van/470f427469.jpg,artifacts/clean_images/0326_ngua_van.png,0.44743414000192017,0.7000000000000001
+327,ngua_van,image/ngua_van/545d133e93.jpg,artifacts/clean_images/0327_ngua_van.png,0.3560581282843352,0.8055555555555555
+328,ngua_van,image/ngua_van/54b4bd58d6.jpg,artifacts/clean_images/0328_ngua_van.png,0.6062730567604399,1.0
+329,ngua_van,image/ngua_van/60af7b19e1.jpg,artifacts/clean_images/0329_ngua_van.png,0.5610393611515682,1.0
+330,ngua_van,image/ngua_van/733f88ba78.jpg,artifacts/clean_images/0330_ngua_van.png,0.5331062578285786,1.0
+331,ngua_van,image/ngua_van/Anh-Caption-4-1742459375.webp,artifacts/clean_images/0331_ngua_van.png,0.49619628204612265,0.9166666666666666
+332,ngua_van,image/ngua_van/con-ngua-van_result.jpg,artifacts/clean_images/0332_ngua_van.png,0.5262714506832153,0.7555555555555555
+333,ngua_van,image/ngua_van/images (1).jpg,artifacts/clean_images/0333_ngua_van.png,0.3250816681218377,1.0
+334,ngua_van,image/ngua_van/images (2).jpg,artifacts/clean_images/0334_ngua_van.png,0.09993192068326578,0.41666666666666663
+335,ngua_van,image/ngua_van/images (3).jpg,artifacts/clean_images/0335_ngua_van.png,0.22482282638260015,1.0
+336,ngua_van,image/ngua_van/images (4).jpg,artifacts/clean_images/0336_ngua_van.png,0.20937680059430233,0.8666666666666667
+337,ngua_van,image/ngua_van/images.jpg,artifacts/clean_images/0337_ngua_van.png,0.16750038169195453,1.0
+338,ngua_van,image/ngua_van/tải xuống (1).jpg,artifacts/clean_images/0338_ngua_van.png,0.27865518691767865,0.8875
+339,ngua_van,image/ngua_van/tải xuống.jpg,artifacts/clean_images/0339_ngua_van.png,0.281360175110303,0.9166666666666666
+340,soc,image/soc/soc_001.jpeg,artifacts/clean_images/0340_soc.png,0.19520609735719055,0.8333333333333333
+341,soc,image/soc/soc_004.jpeg,artifacts/clean_images/0341_soc.png,0.11899475546588481,0.2
+342,soc,image/soc/soc_006.jpeg,artifacts/clean_images/0342_soc.png,0.4078935985666324,1.0
+343,soc,image/soc/soc_007.jpeg,artifacts/clean_images/0343_soc.png,0.1996233446712465,0.8666666666666667
+344,soc,image/soc/soc_009.jpeg,artifacts/clean_images/0344_soc.png,0.14623161934577747,0.41666666666666663
+345,soc,image/soc/soc_012.jpeg,artifacts/clean_images/0345_soc.png,0.1419852598578715,0.5
+346,soc,image/soc/soc_013.jpeg,artifacts/clean_images/0346_soc.png,0.18714339797438848,0.9166666666666666
+347,soc,image/soc/soc_014.jpeg,artifacts/clean_images/0347_soc.png,0.16674193717241612,1.0
+348,soc,image/soc/soc_017.jpeg,artifacts/clean_images/0348_soc.png,0.12493338635804042,1.0
+349,soc,image/soc/soc_018.jpeg,artifacts/clean_images/0349_soc.png,0.3546729726640524,0.8041666666666667
+350,soc,image/soc/soc_020.jpeg,artifacts/clean_images/0350_soc.png,0.2852775578231366,1.0
+351,soc,image/soc/soc_021.jpeg,artifacts/clean_images/0351_soc.png,0.2592182987315131,0.9166666666666666
+352,soc,image/soc/soc_022.jpeg,artifacts/clean_images/0352_soc.png,0.21196551109279,0.7
+353,soc,image/soc/soc_025.jpeg,artifacts/clean_images/0353_soc.png,0.11862575546572611,0.25
+354,soc,image/soc/soc_027.jpeg,artifacts/clean_images/0354_soc.png,0.32823057309821135,1.0
+355,soc,image/soc/soc_028.jpeg,artifacts/clean_images/0355_soc.png,0.28845708154306277,0.8041666666666667
+356,soc,image/soc/soc_030.jpeg,artifacts/clean_images/0356_soc.png,0.17235964760166075,0.5833333333333333
+357,soc,image/soc/soc_033.jpeg,artifacts/clean_images/0357_soc.png,0.3472449253720987,1.0
+358,soc,image/soc/soc_034.jpeg,artifacts/clean_images/0358_soc.png,0.29550445181167223,1.0
+359,soc,image/soc/soc_036.jpeg,artifacts/clean_images/0359_soc.png,0.17016912944007478,0.75
+360,soc,image/soc/soc_037.jpeg,artifacts/clean_images/0360_soc.png,0.32887289236703493,1.0
+361,soc,image/soc/soc_038.jpeg,artifacts/clean_images/0361_soc.png,0.101053743378675,0.0
+362,soc,image/soc/soc_039.jpeg,artifacts/clean_images/0362_soc.png,0.14164410923784748,1.0
+363,soc,image/soc/soc_040.jpeg,artifacts/clean_images/0363_soc.png,0.1058590189362602,0.0
+364,soc,image/soc/soc_041.jpeg,artifacts/clean_images/0364_soc.png,0.14796649145517593,0.325
+365,soc,image/soc/soc_042.jpeg,artifacts/clean_images/0365_soc.png,0.11075095358698947,0.5
+366,soc,image/soc/soc_043.jpeg,artifacts/clean_images/0366_soc.png,0.15301750024323318,0.5
+367,soc,image/soc/soc_044.jpeg,artifacts/clean_images/0367_soc.png,0.13459215610441186,0.25
+368,soc,image/soc/soc_045.jpeg,artifacts/clean_images/0368_soc.png,0.14870133294040394,0.3333333333333333
+369,soc,image/soc/soc_046.jpeg,artifacts/clean_images/0369_soc.png,0.22894978179818265,0.7000000000000001
+370,soc,image/soc/soc_047.jpeg,artifacts/clean_images/0370_soc.png,0.26903964848022177,0.8666666666666667
+371,soc,image/soc/soc_048.jpeg,artifacts/clean_images/0371_soc.png,0.24374554166342516,0.95
+372,soc,image/soc/soc_049.jpeg,artifacts/clean_images/0372_soc.png,0.20207858511414523,0.8666666666666667
+373,soc,image/soc/soc_050.jpeg,artifacts/clean_images/0373_soc.png,0.24457194472405977,0.8333333333333333
+374,soc,image/soc/soc_051.jpeg,artifacts/clean_images/0374_soc.png,0.2242620969241107,0.4777777777777777
+375,soc,image/soc/soc_052.jpeg,artifacts/clean_images/0375_soc.png,0.19733442838039406,1.0
+376,soc,image/soc/soc_056.jpeg,artifacts/clean_images/0376_soc.png,0.13419736980608674,0.4777777777777777
+377,soc,image/soc/soc_058.jpeg,artifacts/clean_images/0377_soc.png,0.2330604434744314,1.0
+378,soc,image/soc/soc_059.jpeg,artifacts/clean_images/0378_soc.png,0.13556951476827497,0.0
+379,soc,image/soc/soc_062.jpeg,artifacts/clean_images/0379_soc.png,0.28482660917552727,0.8041666666666667
+380,soc,image/soc/soc_063.jpeg,artifacts/clean_images/0380_soc.png,0.2727007345569416,0.8666666666666667
+381,soc,image/soc/soc_064.jpeg,artifacts/clean_images/0381_soc.png,0.16153040084322393,0.3666666666666667
+382,soc,image/soc/soc_065.jpeg,artifacts/clean_images/0382_soc.png,0.2819738011813407,1.0
+383,soc,image/soc/soc_066.jpeg,artifacts/clean_images/0383_soc.png,0.16277982980180064,1.0
+384,soc,image/soc/soc_067.jpeg,artifacts/clean_images/0384_soc.png,0.14658451792958782,0.7
+385,soc,image/soc/soc_071.jpeg,artifacts/clean_images/0385_soc.png,0.18518858721147258,0.8333333333333333
+386,soc,image/soc/soc_072.jpeg,artifacts/clean_images/0386_soc.png,0.19094037737280192,1.0
+387,soc,image/soc/soc_073.jpeg,artifacts/clean_images/0387_soc.png,0.25882370055958026,1.0
+388,soc,image/soc/soc_074.jpeg,artifacts/clean_images/0388_soc.png,0.17748831994948516,0.6791666666666667
+389,soc,image/soc/soc_075.jpeg,artifacts/clean_images/0389_soc.png,0.29744164607973356,0.95
+390,soc,image/soc/soc_076.jpeg,artifacts/clean_images/0390_soc.png,0.31830787817661366,0.8041666666666667
+391,soc,image/soc/soc_077.jpeg,artifacts/clean_images/0391_soc.png,0.3718219482793859,1.0
+392,soc,image/soc/soc_078.jpeg,artifacts/clean_images/0392_soc.png,0.24849029874350761,0.8055555555555555
+393,soc,image/soc/soc_079.jpeg,artifacts/clean_images/0393_soc.png,0.4054304105881268,1.0
+394,soc,image/soc/soc_080.jpeg,artifacts/clean_images/0394_soc.png,0.15874995080138538,0.9166666666666666
+395,soc,image/soc/soc_081.jpeg,artifacts/clean_images/0395_soc.png,0.14220180593731152,0.7000000000000001
+396,soc,image/soc/soc_082.jpeg,artifacts/clean_images/0396_soc.png,0.31826059582842886,0.8041666666666667
+397,soc,image/soc/soc_083.jpeg,artifacts/clean_images/0397_soc.png,0.37313012152901004,1.0
+398,soc,image/soc/soc_084.jpeg,artifacts/clean_images/0398_soc.png,0.40548867201838,1.0
+399,soc,image/soc/soc_085.jpeg,artifacts/clean_images/0399_soc.png,0.38237639503170223,1.0
+400,su_tu,image/su_tu/20260416_1653_image.png,artifacts/clean_images/0400_su_tu.png,0.43574139308051746,1.0
+401,su_tu,image/su_tu/20260416_1655_image (1).png,artifacts/clean_images/0401_su_tu.png,0.3995993937061577,0.9166666666666666
+402,su_tu,image/su_tu/20260416_1655_image.png,artifacts/clean_images/0402_su_tu.png,0.4669748607324402,1.0
+403,su_tu,image/su_tu/229724602_1709208605940903_6561706700202733442_n.jpg,artifacts/clean_images/0403_su_tu.png,0.09743447312111161,0.25
+404,su_tu,image/su_tu/35061642676_e3cff480be_b.png,artifacts/clean_images/0404_su_tu.png,0.05708091367636789,0.25
+405,su_tu,image/su_tu/355a292afc.jpg,artifacts/clean_images/0405_su_tu.png,0.1350463197023532,1.0
+406,su_tu,image/su_tu/49ce57d2a1.jpg,artifacts/clean_images/0406_su_tu.png,0.11158597923144535,0.0
+407,su_tu,image/su_tu/a10473a138d92aa8de248fca2c063ed4.png,artifacts/clean_images/0407_su_tu.png,0.368115273939236,0.9166666666666666
+408,su_tu,image/su_tu/francesco-zxnkxnr32ng-unsplash-42764298755268718036403.jpg,artifacts/clean_images/0408_su_tu.png,0.31379834141112434,0.7555555555555555
+409,su_tu,image/su_tu/images.jpeg.png,artifacts/clean_images/0409_su_tu.png,0.37672702629653176,1.0
+410,su_tu,image/su_tu/istockphoto-153525643-612x612.png,artifacts/clean_images/0410_su_tu.png,0.42860843038963775,0.95
+411,su_tu,image/su_tu/istockphoto-482040100-612x612.png,artifacts/clean_images/0411_su_tu.png,0.42414434936256756,1.0
+412,su_tu,image/su_tu/istockphoto-512745220-612x612.png,artifacts/clean_images/0412_su_tu.png,0.3544928700766842,0.7555555555555555
+413,su_tu,image/su_tu/lionn.png,artifacts/clean_images/0413_su_tu.png,0.43534003770190766,0.95
+414,su_tu,image/su_tu/z7750960157720_06c251cfc25909840a430fc751902fd2.jpg,artifacts/clean_images/0414_su_tu.png,0.42864894676583637,0.95
+415,su_tu,image/su_tu/z7750960180465_36dbac2816c472d22122e5850c5f767b.jpg,artifacts/clean_images/0415_su_tu.png,0.3860484302363957,1.0
+416,su_tu,image/su_tu/z7750960195660_c0048c08a69d334071060aea996a9443.jpg,artifacts/clean_images/0416_su_tu.png,0.39038558329916906,0.95
+417,tiger,image/tiger/1e821d2ec6.jpg,artifacts/clean_images/0417_tiger.png,0.04572628669871382,0.0
+418,tiger,image/tiger/2c75c39ece.jpg,artifacts/clean_images/0418_tiger.png,0.16017000518853583,0.2
+419,tiger,image/tiger/34b18d50f3.jpg,artifacts/clean_images/0419_tiger.png,0.13419443339402293,0.5833333333333333
+420,tiger,image/tiger/38ef994862.jpg,artifacts/clean_images/0420_tiger.png,0.6565358325129269,1.0
+421,tiger,image/tiger/40be6dc37a.jpg,artifacts/clean_images/0421_tiger.png,0.6191879329948939,0.9166666666666666
+422,tiger,image/tiger/590c32df87.jpg,artifacts/clean_images/0422_tiger.png,0.7114653076516241,1.0
+423,tiger,image/tiger/6e21804c31.jpg,artifacts/clean_images/0423_tiger.png,0.30223436352674465,0.3333333333333333
+424,tiger,image/tiger/712d7f2306.jpg,artifacts/clean_images/0424_tiger.png,0.6383790564111312,1.0
+425,tiger,image/tiger/images (1).jpg,artifacts/clean_images/0425_tiger.png,0.1851342581768265,0.0
+426,tiger,image/tiger/images.jpg,artifacts/clean_images/0426_tiger.png,0.6630641926763535,0.8041666666666667
+427,tiger,image/tiger/tải xuống (3).jpg,artifacts/clean_images/0427_tiger.png,0.14079096133814883,0.25
+428,tiger,image/tiger/tải xuống.jpg,artifacts/clean_images/0428_tiger.png,0.5996241689163528,1.0
+429,tiger,image/tiger/z7733452403571_41b48df794b939aa5ef4f3c4f340172e.jpg,artifacts/clean_images/0429_tiger.png,0.6687807958312025,1.0
+430,tiger,image/tiger/z7733452404026_e9e4ba84534cc6f65109f0c4c732ebeb.jpg,artifacts/clean_images/0430_tiger.png,0.6501437298068343,1.0
+431,tiger,image/tiger/z7733452404027_a0a586bebaa8d8d2ced8e0f6b5e6196f.jpg,artifacts/clean_images/0431_tiger.png,0.6524792616157733,1.0
+432,tiger,image/tiger/z7733452405445_d8e6381a3fe2c100b8d2dd2608bef752.jpg,artifacts/clean_images/0432_tiger.png,0.6554078501648658,1.0
+433,tiger,image/tiger/z7733452407563_9dcee7480999e971869b6a78ed41bd7f.jpg,artifacts/clean_images/0433_tiger.png,0.6845673736327338,0.95
+434,tiger,image/tiger/z7733452407564_4357baf21d201920d866e74a4912697b.jpg,artifacts/clean_images/0434_tiger.png,0.6899955253991658,1.0
+435,tiger,image/tiger/z7733452407565_77419e149f87e3ba9b5c3b53571ccaf5.jpg,artifacts/clean_images/0435_tiger.png,0.6777684939337951,1.0
+436,tiger,image/tiger/z7733452408743_3380c4d8cb178778d1db6585de38b624.jpg,artifacts/clean_images/0436_tiger.png,0.6994812792976599,1.0
+437,tiger,image/tiger/z7750899754182_b6a92fd61478d8e759088b557cd8d1e0.jpg,artifacts/clean_images/0437_tiger.png,0.7325723402165653,1.0
+438,tiger,image/tiger/z7750899767935_40693a5fc8b1d2c8ace798d2145d4014.jpg,artifacts/clean_images/0438_tiger.png,0.7638974152204083,1.0
+439,tiger,image/tiger/z7750899768045_3553961d7c5afbced70b993c0dce3cf7.jpg,artifacts/clean_images/0439_tiger.png,0.7476267155374937,1.0
+440,tiger,image/tiger/z7750899785052_87e152be7dd177b3a11193a14c19fafe.jpg,artifacts/clean_images/0440_tiger.png,0.7545372823216193,1.0
+441,tiger,image/tiger/z7750899785053_7662b12ee06c67ffd8bc363a310b0a90.jpg,artifacts/clean_images/0441_tiger.png,0.7578451973034313,1.0
+442,tiger,image/tiger/z7750899801760_45e102986f154f47bd605e673ed8770f.jpg,artifacts/clean_images/0442_tiger.png,0.763938974490928,1.0
+443,trau nuoc,image/trau nuoc/trau_nuoc_002.jpg,artifacts/clean_images/0443_trau nuoc.png,0.4910120458733463,1.0
+444,trau nuoc,image/trau nuoc/trau_nuoc_003.jpg,artifacts/clean_images/0444_trau nuoc.png,0.5848555516200542,1.0
+445,trau nuoc,image/trau nuoc/trau_nuoc_006.jpg,artifacts/clean_images/0445_trau nuoc.png,0.6408616928636952,1.0
+446,trau nuoc,image/trau nuoc/trau_nuoc_011.jpg,artifacts/clean_images/0446_trau nuoc.png,0.25104962844161594,0.3333333333333333
+447,trau nuoc,image/trau nuoc/trau_nuoc_012.jpg,artifacts/clean_images/0447_trau nuoc.png,0.09911186275319997,0.25
+448,trau nuoc,image/trau nuoc/trau_nuoc_015.jpg,artifacts/clean_images/0448_trau nuoc.png,0.5638046931992456,1.0
+449,trau nuoc,image/trau nuoc/trau_nuoc_018.jpg,artifacts/clean_images/0449_trau nuoc.png,0.30763403282952306,0.9166666666666666
+450,trau nuoc,image/trau nuoc/trau_nuoc_019.jpg,artifacts/clean_images/0450_trau nuoc.png,0.47729724011969293,1.0
+451,trau nuoc,image/trau nuoc/trau_nuoc_021.jpg,artifacts/clean_images/0451_trau nuoc.png,0.27957043414727756,0.8875
+452,trau nuoc,image/trau nuoc/trau_nuoc_028.jpg,artifacts/clean_images/0452_trau nuoc.png,0.4726550898765871,0.8875
+453,trau nuoc,image/trau nuoc/trau_nuoc_030.jpg,artifacts/clean_images/0453_trau nuoc.png,0.37049681581100935,0.8875
+454,trau nuoc,image/trau nuoc/trau_nuoc_033.jpg,artifacts/clean_images/0454_trau nuoc.png,0.3671811454683188,1.0
+455,trau nuoc,image/trau nuoc/trau_nuoc_037.jpg,artifacts/clean_images/0455_trau nuoc.png,0.559979013687838,1.0
+456,trau nuoc,image/trau nuoc/trau_nuoc_042.jpg,artifacts/clean_images/0456_trau nuoc.png,0.16094290057569982,0.5833333333333333
+457,trau nuoc,image/trau nuoc/trau_nuoc_055.jpg,artifacts/clean_images/0457_trau nuoc.png,0.5516942078167933,1.0
+458,trau nuoc,image/trau nuoc/trau_nuoc_056.jpg,artifacts/clean_images/0458_trau nuoc.png,0.45274354550486623,1.0
+459,trau nuoc,image/trau nuoc/trau_nuoc_057.jpg,artifacts/clean_images/0459_trau nuoc.png,0.6460036574822494,0.95
+460,trau nuoc,image/trau nuoc/trau_nuoc_058.jpg,artifacts/clean_images/0460_trau nuoc.png,0.6789762109376583,1.0
+461,trau nuoc,image/trau nuoc/trau_nuoc_059.jpg,artifacts/clean_images/0461_trau nuoc.png,0.5130428813478283,1.0
+462,trau nuoc,image/trau nuoc/trau_nuoc_060.jpg,artifacts/clean_images/0462_trau nuoc.png,0.3043512860393186,0.25
+463,trau nuoc,image/trau nuoc/trau_nuoc_061.jpg,artifacts/clean_images/0463_trau nuoc.png,0.07989995676128404,0.0
+464,trau nuoc,image/trau nuoc/trau_nuoc_062.jpg,artifacts/clean_images/0464_trau nuoc.png,0.4905661364841733,1.0
+465,trau nuoc,image/trau nuoc/trau_nuoc_063.jpg,artifacts/clean_images/0465_trau nuoc.png,0.536416699311433,1.0
+466,trau nuoc,image/trau nuoc/trau_nuoc_064.jpg,artifacts/clean_images/0466_trau nuoc.png,0.6632591960711125,1.0
+467,trau nuoc,image/trau nuoc/trau_nuoc_065.jpg,artifacts/clean_images/0467_trau nuoc.png,0.5345791832557972,1.0
+468,trau nuoc,image/trau nuoc/trau_nuoc_066.jpg,artifacts/clean_images/0468_trau nuoc.png,0.4328115999352864,0.7000000000000001
+469,trau nuoc,image/trau nuoc/trau_nuoc_070.jpg,artifacts/clean_images/0469_trau nuoc.png,0.18140959081554237,1.0
+470,trau nuoc,image/trau nuoc/trau_nuoc_073.jpg,artifacts/clean_images/0470_trau nuoc.png,0.4805567870424111,1.0
+471,trau nuoc,image/trau nuoc/trau_nuoc_074.jpg,artifacts/clean_images/0471_trau nuoc.png,0.1568963490176753,1.0
+472,trau nuoc,image/trau nuoc/trau_nuoc_076.jpg,artifacts/clean_images/0472_trau nuoc.png,0.5172432073193102,0.95
+473,trau nuoc,image/trau nuoc/trau_nuoc_078.jpg,artifacts/clean_images/0473_trau nuoc.png,0.5292667799916679,0.95
+474,trau nuoc,image/trau nuoc/trau_nuoc_080.jpg,artifacts/clean_images/0474_trau nuoc.png,0.2714495141574046,1.0
+475,trau nuoc,image/trau nuoc/trau_nuoc_081.jpg,artifacts/clean_images/0475_trau nuoc.png,0.3377044027759965,0.8666666666666667
+476,trau nuoc,image/trau nuoc/trau_nuoc_082.jpg,artifacts/clean_images/0476_trau nuoc.png,0.4535232738557312,0.8666666666666667
+477,trau nuoc,image/trau nuoc/trau_nuoc_084.jpg,artifacts/clean_images/0477_trau nuoc.png,0.32339283981475053,0.95
+478,trau nuoc,image/trau nuoc/trau_nuoc_085.jpg,artifacts/clean_images/0478_trau nuoc.png,0.2880796688429383,0.6791666666666667
+479,trau nuoc,image/trau nuoc/trau_nuoc_087.jpg,artifacts/clean_images/0479_trau nuoc.png,0.4406799503369113,1.0
+480,trau nuoc,image/trau nuoc/trau_nuoc_088.jpg,artifacts/clean_images/0480_trau nuoc.png,0.34366618957536177,1.0
+481,trau nuoc,image/trau nuoc/trau_nuoc_089.jpg,artifacts/clean_images/0481_trau nuoc.png,0.43821415560626065,1.0
+482,trau nuoc,image/trau nuoc/trau_nuoc_090.jpg,artifacts/clean_images/0482_trau nuoc.png,0.5066372132128591,0.8666666666666667
+483,trau nuoc,image/trau nuoc/trau_nuoc_091.jpg,artifacts/clean_images/0483_trau nuoc.png,0.37914512320247895,1.0
+484,voi,image/voi/elephant (101).jpeg,artifacts/clean_images/0484_voi.png,0.2387752321581874,1.0
+485,voi,image/voi/elephant (172).jpeg,artifacts/clean_images/0485_voi.png,0.35694967938250816,0.7000000000000001
+486,voi,image/voi/elephant (187).jpg,artifacts/clean_images/0486_voi.png,0.09967354446615868,0.25
+487,voi,image/voi/elephant (218).jpeg,artifacts/clean_images/0487_voi.png,0.3053147323905086,0.8666666666666667
+488,voi,image/voi/elephant (243).jpg,artifacts/clean_images/0488_voi.png,0.16414056642678287,0.8333333333333333
+489,voi,image/voi/elephant (253).jpeg,artifacts/clean_images/0489_voi.png,0.4335763718128386,1.0
+490,voi,image/voi/elephant (254).jpeg,artifacts/clean_images/0490_voi.png,0.06327419133117196,0.0
+491,voi,image/voi/elephant (254).jpg,artifacts/clean_images/0491_voi.png,0.3951171906372985,0.8875
+492,voi,image/voi/elephant (271).jpg,artifacts/clean_images/0492_voi.png,0.3354541921691408,0.8055555555555555
+493,voi,image/voi/elephant (287).jpg,artifacts/clean_images/0493_voi.png,0.42506353330446955,1.0
+494,voi,image/voi/elephant (302).jpeg,artifacts/clean_images/0494_voi.png,0.10938573162279307,0.0
+495,voi,image/voi/elephant (316).jpeg,artifacts/clean_images/0495_voi.png,0.08299830685372557,0.0
+496,voi,image/voi/elephant (346).jpeg,artifacts/clean_images/0496_voi.png,0.13693228812211464,0.0
+497,voi,image/voi/elephant (354).jpg,artifacts/clean_images/0497_voi.png,0.4215966620949853,1.0
+498,voi,image/voi/elephant (359).jpeg,artifacts/clean_images/0498_voi.png,0.15988184201085479,0.5
+499,voi,image/voi/elephant (38).jpg,artifacts/clean_images/0499_voi.png,0.2322763880126304,1.0
+500,voi,image/voi/elephant (436).jpeg,artifacts/clean_images/0500_voi.png,0.06573044880717992,0.0
+501,voi,image/voi/elephant (441).jpeg,artifacts/clean_images/0501_voi.png,0.12828283372069374,0.0
+502,voi,image/voi/elephant (578).jpeg,artifacts/clean_images/0502_voi.png,0.21470102134101895,0.2
+503,voi,image/voi/elephant (593).jpeg,artifacts/clean_images/0503_voi.png,0.14447159224606643,0.5333333333333333
+504,voi,image/voi/elephant (597).jpeg,artifacts/clean_images/0504_voi.png,0.2449089578947134,0.8055555555555555
+505,voi,image/voi/elephant (675).jpeg,artifacts/clean_images/0505_voi.png,0.172721782762524,0.5
+506,voi,image/voi/elephant (874).jpeg,artifacts/clean_images/0506_voi.png,0.27114375154751125,0.325
+507,voi,image/voi/elephant (89).jpeg,artifacts/clean_images/0507_voi.png,0.3244784508728865,0.8666666666666667
+508,voi,image/voi/elephant (894).jpeg,artifacts/clean_images/0508_voi.png,0.10676704370902927,0.0
+509,voi,image/voi/elephant (898).jpeg,artifacts/clean_images/0509_voi.png,0.11505147470421695,0.5
+510,voi,image/voi/elephant (912).jpeg,artifacts/clean_images/0510_voi.png,0.1459755303648426,0.0
+511,voi,image/voi/elephant (92).jpeg,artifacts/clean_images/0511_voi.png,0.1695942004490142,0.5
+512,voi,image/voi/elephant (938).jpeg,artifacts/clean_images/0512_voi.png,0.30511129715586827,0.4777777777777777
+513,voi,image/voi/elephant (97).jpeg,artifacts/clean_images/0513_voi.png,0.2200516107064189,0.25
+514,voi,image/voi/elephant (971).jpeg,artifacts/clean_images/0514_voi.png,0.04986745185575843,0.0
+515,voi,image/voi/elephant (989).jpeg,artifacts/clean_images/0515_voi.png,0.2896632860114688,0.8875
+516,voi,image/voi/elephant (993).jpeg,artifacts/clean_images/0516_voi.png,0.27076393730028486,1.0
+517,voi,image/voi/elephant (996).jpeg,artifacts/clean_images/0517_voi.png,0.31591336649140467,0.8055555555555555
